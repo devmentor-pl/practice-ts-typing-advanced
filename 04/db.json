@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "id": "3744",
+      "firstName": "Karolina",
+      "lastName": "Jankowska",
+      "birthDate": "1996-05-22",
+      "login": "karolina96",
+      "email": "karolina@example.com",
+      "password": "tajnehaslo123",
+      "passwordHash": "c90d91066c01d92ed21430c1562f4d13d554aa566ad794f56fc605c9b20ea9cb"
+    },
+    {
+      "id": "2544",
+      "firstName": "Karolina",
+      "lastName": "Jankowska",
+      "birthDate": "1996-05-22",
+      "login": "karolina96",
+      "email": "karolina@example.com",
+      "password": "qwerty",
+      "passwordHash": "65e84be33532fb784c48129675f9eff3a682b27168c0ea744b2cf58ee02337c5"
+    }
+  ]
+}
