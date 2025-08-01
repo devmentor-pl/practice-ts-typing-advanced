@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <title>Test fetch</title>
+</head>
+<body>
+  <script>
+    const url = 'https://pokeapi.co/api/v2/pokemon?limit=10';
+
+    function getPokemons(url) {
+      return fetch(url)
+        .then(response => response.json())
+        .then(data => {
+          console.log(data);
+        });
+    }
+
+    getPokemons(url);
+  </script>
+</body>
+</html>
